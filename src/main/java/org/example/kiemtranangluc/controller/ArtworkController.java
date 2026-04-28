@@ -65,6 +65,7 @@ public class ArtworkController {
                              BindingResult result, @PathVariable Long id, Model model){
         if (result.hasErrors()){
             model.addAttribute("artwork", dto);
+            model.addAttribute("action", "/artwork/update/" + id);
             return "form";
         }
 
